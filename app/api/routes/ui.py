@@ -51,7 +51,7 @@ _BASE = """<!DOCTYPE html>
 </head>
 <body>
 <header>
-  <h1>🏍️ Avito Scraper</h1>
+  <h1>Avito Scraper</h1>
   <nav>
     <a href="/">Dashboard</a>
     <a href="/ui/phones">Phone Numbers</a>

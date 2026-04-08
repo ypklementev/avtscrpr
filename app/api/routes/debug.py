@@ -113,7 +113,7 @@ async def gallery() -> HTMLResponse:
 </head>
 <body>
 <header>
-  <h1>🔍 Debug Captures</h1>
+  <h1>Debug Captures</h1>
   <a href="/">← dashboard</a>
 </header>
 <main>
@@ -167,7 +167,7 @@ async def viewer(stem: str) -> HTMLResponse:
 </head>
 <body>
 <header>
-  <h1>🔍 Debug Captures</h1>
+  <h1>Debug Captures</h1>
   <a href="/debug/captures">← all captures</a>
   <span style="color:#484f58;font-size:.82rem;font-family:monospace">{stem}</span>
   <span style="margin-left:auto;display:flex;gap:.8rem">
