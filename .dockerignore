@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+.venv
+venv
+.env
+.git
+.gitignore
+*.md
+.pytest_cache
+htmlcov
+.coverage
